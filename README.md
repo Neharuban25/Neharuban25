@@ -37,7 +37,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=unity,cs,git,github,blender,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=unity,cs,github,blender&theme=dark" />
 
 </div>
 
